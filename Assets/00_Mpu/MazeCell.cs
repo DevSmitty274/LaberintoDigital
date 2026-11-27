@@ -26,6 +26,28 @@ public class MazeCell : MonoBehaviour
     public bool HasFrontWall => _frontWall.activeSelf;
     public bool HasBackWall => _backWall.activeSelf;
 
+    void Awake()
+    {
+        AgregarTrigger(_leftWall);
+        AgregarTrigger(_rightWall);
+        AgregarTrigger(_frontWall);
+        AgregarTrigger(_backWall);
+    }
+
+    private void AgregarTrigger(GameObject wall)
+    {
+        if (wall == null) return;
+
+        BoxCollider solido = wall.GetComponent<BoxCollider>();
+        if (solido == null) return;
+
+        solido.isTrigger = false; 
+
+        BoxCollider trigger = wall.AddComponent<BoxCollider>();
+        trigger.center = solido.center;
+        trigger.size = solido.size * 1.1f;
+        trigger.isTrigger = true;
+    }
     public void Visit()
     {
         IsVisited = true;

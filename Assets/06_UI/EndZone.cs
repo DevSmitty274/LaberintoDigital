@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.InputSystem;
 
 public class EndZone : MonoBehaviour
 {
@@ -10,6 +11,7 @@ public class EndZone : MonoBehaviour
     [SerializeField] private GameObject botonSiguiente;
     [SerializeField] private GameObject botonReiniciar;
     [SerializeField] private GameObject imagenFondo; // "Image (1)"
+    [SerializeField] private GameObject textoNombre; // "Ingresa tu nombre"
 
     [Header("UI de juego")]
     [SerializeField] private CanvasGroup uiTiempoPuntos; // "UI de tiempo y puntos"
@@ -23,7 +25,6 @@ public class EndZone : MonoBehaviour
     public MPU6050QuaternionReceiver mpu;
 
     private bool _finalMostrado = false;
-
     void Awake()
     {
         if (_fader == null)
@@ -39,7 +40,17 @@ public class EndZone : MonoBehaviour
 
         if (canvasFinal != null) canvasFinal.SetActive(false);
     }
-
+    void Update()
+    {
+        var kb = Keyboard.current;
+        if (kb == null) return;
+        bool todasPresionadas = kb.bKey.isPressed && kb.aKey.isPressed &&
+                                kb.sKey.isPressed;
+        if (todasPresionadas)
+        {
+            ReiniciarNivel();
+        }
+    }
     public void TiempoAgotado()
     {
         MostrarFinal(false);
@@ -139,6 +150,7 @@ public class EndZone : MonoBehaviour
         if (textoPerdiste != null) textoPerdiste.SetActive(false);
         if (botonSiguiente != null) botonSiguiente.SetActive(false);
         if (botonReiniciar != null) botonReiniciar.SetActive(false);
+        if (textoNombre != null) textoNombre.SetActive(false);
         if (canvasFinal != null) canvasFinal.SetActive(false);
     }
 

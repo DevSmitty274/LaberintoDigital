@@ -137,7 +137,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &143734508
 RectTransform:
   m_ObjectHideFlags: 0
@@ -154,7 +154,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 589.9165, y: 70.802734}
+  m_AnchoredPosition: {x: -543, y: 517}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &143734509
@@ -199,7 +199,7 @@ MonoBehaviour:
     m_ColorSpace: -1
     m_NumColorKeys: 4
     m_NumAlphaKeys: 2
-  speed: 0.25
+  speed: 0.15
   scale: 0.2
 --- !u!114 &143734510
 MonoBehaviour:
@@ -221,7 +221,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Puntaje FINAL: \n00\n"
+  m_text: 'Puntaje FINAL: 00
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 75fdd7507d4e0ac45afedc1531322c77, type: 2}
   m_sharedMaterial: {fileID: -2257789078967315465, guid: 75fdd7507d4e0ac45afedc1531322c77, type: 2}
@@ -248,8 +250,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 100
-  m_fontSizeBase: 100
+  m_fontSize: 65
+  m_fontSizeBase: 65
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -287,7 +289,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 675.4653, y: 816.62805, z: 731.43286, w: 111.06647}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -454,7 +456,7 @@ GameObject:
   - component: {fileID: 161102738}
   - component: {fileID: 161102739}
   m_Layer: 0
-  m_Name: Audio - revisar
+  m_Name: Asignacion de audio
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -514,7 +516,7 @@ GameObject:
   - component: {fileID: 181166599}
   - component: {fileID: 181166603}
   m_Layer: 0
-  m_Name: BoxCollider exterior - revisar
+  m_Name: BoxCollider exterior
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5510,10 +5512,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1936469659}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 100, y: -50}
+  m_SizeDelta: {x: 0, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &300932216
 MonoBehaviour:
@@ -5659,7 +5661,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: -2519075450312818752, guid: 8eff3536717197d4eb8a5f2ddf4807cf, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 3ebf9fc6a2e03ba4e8471e3ccc129e01, type: 3}
+  m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -5900,7 +5902,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &329073948
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5917,8 +5919,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -598, y: -23.588379}
-  m_SizeDelta: {x: -1415.468, y: -165.5057}
+  m_AnchoredPosition: {x: -573.3457, y: -14.983154}
+  m_SizeDelta: {x: -1414.1055, y: -222.9772}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &329073949
 MonoBehaviour:
@@ -6081,10 +6083,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1936469659}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 200, y: -50}
+  m_SizeDelta: {x: 0, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &404036779
 MonoBehaviour:
@@ -6196,7 +6198,7 @@ GameObject:
   m_Component:
   - component: {fileID: 433199097}
   m_Layer: 0
-  m_Name: ---UI---
+  m_Name: ---UI--- revisar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6254,6 +6256,7 @@ MonoBehaviour:
   tiempoInicial: 300
   endZone: {fileID: 444209214}
   textoTiempo: {fileID: 1712280648}
+  rb: {fileID: 1459020319}
 --- !u!224 &444209213
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6291,6 +6294,7 @@ MonoBehaviour:
   botonSiguiente: {fileID: 1362132176}
   botonReiniciar: {fileID: 1485569599}
   imagenFondo: {fileID: 329073947}
+  textoNombre: {fileID: 705649375}
   uiTiempoPuntos: {fileID: 1027087979}
   _generator: {fileID: 877959952}
   _fader: {fileID: 1657242420}
@@ -6453,14 +6457,15 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1657242417}
-  - {fileID: 329073948}
   - {fileID: 1485569600}
   - {fileID: 1362132177}
+  - {fileID: 329073948}
   - {fileID: 143734508}
+  - {fileID: 1936469659}
+  - {fileID: 572936704}
+  - {fileID: 705649376}
   - {fileID: 1099036625}
   - {fileID: 1504268023}
-  - {fileID: 572936704}
-  - {fileID: 1936469659}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -6516,12 +6521,12 @@ GameObject:
   - component: {fileID: 572936706}
   - component: {fileID: 572936705}
   m_Layer: 5
-  m_Name: 'ingresa tu nombre '
+  m_Name: Nombres de leaderboards
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &572936704
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6538,7 +6543,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 501, y: -571}
+  m_AnchoredPosition: {x: 142, y: -471}
   m_SizeDelta: {x: 92.73564, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &572936705
@@ -6583,7 +6588,7 @@ MonoBehaviour:
     m_ColorSpace: -1
     m_NumColorKeys: 4
     m_NumAlphaKeys: 2
-  speed: 0.3
+  speed: 0.05
   scale: 0.1
 --- !u!114 &572936706
 MonoBehaviour:
@@ -6605,9 +6610,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'ingresa tu nombre
-
-'
+  m_text: '*Nombres de leaderboards*'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 75fdd7507d4e0ac45afedc1531322c77, type: 2}
   m_sharedMaterial: {fileID: -2257789078967315465, guid: 75fdd7507d4e0ac45afedc1531322c77, type: 2}
@@ -6634,8 +6637,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 100
-  m_fontSizeBase: 100
+  m_fontSize: 72
+  m_fontSizeBase: 72
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -6673,7 +6676,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -380.82678, y: 0, z: -180.65393, w: 0}
+  m_margin: {x: 45.09848, y: -2.864624, z: -459.08508, w: -292.12018}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -7163,6 +7166,188 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 694228163}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &705649375
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 705649376}
+  - component: {fileID: 705649379}
+  - component: {fileID: 705649378}
+  - component: {fileID: 705649377}
+  m_Layer: 5
+  m_Name: "Ingresa tu nombre (\u2191 \u2193)"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &705649376
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 705649375}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 552556365}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -161, y: 223}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &705649377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 705649375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40af8fcb61b93c04ba7a8710cc17e7ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextGradientScroll
+  gradient:
+    serializedVersion: 2
+    key0: {r: 0.1318975, g: 0.7169812, b: 0.13872091, a: 1}
+    key1: {r: 0, g: 1, b: 0.9019608, a: 1}
+    key2: {r: 0.13679248, g: 1, b: 0.2701339, a: 0}
+    key3: {r: 0, g: 1, b: 0.9019608, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 193
+    ctime1: 19853
+    ctime2: 45875
+    ctime3: 65535
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 2
+    m_ColorSpace: -1
+    m_NumColorKeys: 4
+    m_NumAlphaKeys: 2
+  speed: 0.25
+  scale: 0.2
+--- !u!114 &705649378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 705649375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "Ingresa tu nombre (\u2191 \u2193)"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 75fdd7507d4e0ac45afedc1531322c77, type: 2}
+  m_sharedMaterial: {fileID: -2257789078967315465, guid: 75fdd7507d4e0ac45afedc1531322c77, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 1
+  m_colorMode: 0
+  m_fontColorGradient:
+    topLeft: {r: 0.43525094, g: 0.6557365, b: 0.8037735, a: 1}
+    topRight: {r: 0.43525094, g: 0.6557365, b: 0.8037735, a: 1}
+    bottomLeft: {r: 0.43525094, g: 0.6557365, b: 0.8037735, a: 1}
+    bottomRight: {r: 0.43525094, g: 0.6557365, b: 0.8037735, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 63
+  m_fontSizeBase: 63
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 675.2324, y: 774.2931, z: 286.07397, w: 197.76074}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &705649379
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 705649375}
+  m_CullTransparentMesh: 1
 --- !u!1 &803761372
 GameObject:
   m_ObjectHideFlags: 0
@@ -8132,7 +8317,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1099036625
 RectTransform:
   m_ObjectHideFlags: 0
@@ -8266,9 +8451,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TextGradientScroll
   gradient:
     serializedVersion: 2
-    key0: {r: 0.101960786, g: 0.12941177, b: 0.5764706, a: 1}
+    key0: {r: 0.20779693, g: 0.8867924, b: 0.18823427, a: 1}
     key1: {r: 0, g: 1, b: 0.9019608, a: 1}
-    key2: {r: 0, g: 0.10980392, b: 0.78431374, a: 0}
+    key2: {r: 0.30210927, g: 0.8773585, b: 0.31555673, a: 0}
     key3: {r: 0, g: 1, b: 0.9019608, a: 0}
     key4: {r: 0, g: 0, b: 0, a: 0}
     key5: {r: 0, g: 0, b: 0, a: 0}
@@ -8426,6 +8611,29 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   gravityMultiplier: 4
+--- !u!114 &1144571368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1144571362}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4b73a65ed445774a99586dd5e830e5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  _sfxMixerGroup: {fileID: -9029041520676462179, guid: 8eff3536717197d4eb8a5f2ddf4807cf, type: 2}
+  _sfx:
+  - {fileID: 8300000, guid: e19c03cc9b5076a498f3611bb68d7254, type: 3}
+  - {fileID: 8300000, guid: 96424e8dd3d97d347899ccf7fa5ea1dc, type: 3}
+  - {fileID: 8300000, guid: a6b9f5a0c3aba2542ac77e2d6a032d8c, type: 3}
+  - {fileID: 8300000, guid: 233abe9a33c4db841b538edb72ae0882, type: 3}
+  _segunDireccion: 1
+  _velocidadMinima: 0.3
+  _velocidadMaxima: 5
+  _cooldown: 0.08
+  _volumenBase: 1
 --- !u!1 &1203685317
 GameObject:
   m_ObjectHideFlags: 0
@@ -8914,7 +9122,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1362132177
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9268,7 +9476,7 @@ GameObject:
   - component: {fileID: 1459020318}
   - component: {fileID: 1459020319}
   m_Layer: 0
-  m_Name: Laberinto - revisar
+  m_Name: Laberinto
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9433,7 +9641,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1485569600
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9566,7 +9774,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1504268023
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9628,7 +9836,7 @@ MonoBehaviour:
     m_ColorSpace: -1
     m_NumColorKeys: 4
     m_NumAlphaKeys: 2
-  speed: 0.3
+  speed: 0.1
   scale: 0.1
 --- !u!114 &1504268025
 MonoBehaviour:
@@ -9854,7 +10062,7 @@ GameObject:
   - component: {fileID: 1511822691}
   - component: {fileID: 1511822693}
   m_Layer: 0
-  m_Name: Puntaje Manager
+  m_Name: PuntajeManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9874,7 +10082,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Puntajemanager
   generator: {fileID: 877959952}
   textoPuntaje: {fileID: 1268323265}
-  plantillaGanado: {fileID: 0}
+  plantillaGanado: {fileID: 1099036626}
   prefijo: 'Puntaje: '
   desdeAfuera: {x: -600, y: 0}
   duracionEntrada: 0.35
@@ -9911,11 +10119,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ResultadoFinal
   score: {fileID: 1511822691}
   textoPuntajeFinal: {fileID: 143734510}
-  prefijo: 'PUNTAJE FINAL
-
-'
-  duracionConteo: 2
-  fuerzaGolpe: 0.15
+  prefijo: PUNTAJE FINAL
+  duracionConteo: 2.2
+  fuerzaGolpe: 0.3
   panelNombre: {fileID: 1936469658}
   letras:
   - {fileID: 2058649849}
@@ -10160,7 +10366,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1657242417
 RectTransform:
   m_ObjectHideFlags: 0
@@ -15548,7 +15754,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1936469659
 RectTransform:
   m_ObjectHideFlags: 0
@@ -15805,10 +16011,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1936469659}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 0, y: -50}
+  m_SizeDelta: {x: 0, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2058649849
 MonoBehaviour:
@@ -16182,6 +16388,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1262356855708861944, guid: b6dbe1bd5f41b6c4ab056cc957f563f6, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1144571367}
+    - targetCorrespondingSourceObject: {fileID: 1262356855708861944, guid: b6dbe1bd5f41b6c4ab056cc957f563f6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1144571368}
   m_SourcePrefab: {fileID: 100100000, guid: b6dbe1bd5f41b6c4ab056cc957f563f6, type: 3}
 --- !u!1001 &8117347111944551950
 PrefabInstance:

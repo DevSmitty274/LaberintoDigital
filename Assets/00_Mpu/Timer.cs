@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Timer : MonoBehaviour
 {
@@ -21,6 +22,8 @@ public class Timer : MonoBehaviour
     private bool activo = true;
     private bool conexionCerrada = false;
 
+    [SerializeField] private Rigidbody rb;
+
     void OnEnable()
     {
         if (generator != null) generator.OnMazeGenerated += ReiniciarTemporizador;
@@ -41,14 +44,20 @@ public class Timer : MonoBehaviour
     {
         if (!activo) return;
 
+        var kb = Keyboard.current;
+        if (kb != null &&
+            kb.pKey.isPressed && kb.aKey.isPressed &&
+            kb.bKey.isPressed)
+        {
+            ForzarFinTiempo();
+            return;
+        }
+
         tiempoRestante -= Time.deltaTime;
 
         if (tiempoRestante <= 0f)
         {
-            tiempoRestante = 0f;
-            activo = false;
-            ActualizarTexto();
-            TerminarTiempo();
+            ForzarFinTiempo();
             return;
         }
 
@@ -91,9 +100,18 @@ public class Timer : MonoBehaviour
 
         conexionCerrada = true;
     }
+    public void ForzarFinTiempo()
+    {
+        if (!activo) return; 
 
+        tiempoRestante = 0f;
+        activo = false;
+        ActualizarTexto();
+        TerminarTiempo();
+    }
     void TerminarTiempo()
     {
+        rb.isKinematic = false;
         TerminarConexion();
 
         if (endZone != null) endZone.TiempoAgotado();

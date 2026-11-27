@@ -101,6 +101,10 @@ public class Generator : MonoBehaviour
     // true si la última generación fue un reinicio del mismo laberinto (botón Reiniciar)
     public bool EsReinicio { get; private set; }
 
+    [Header("Audio de la pelota")]
+    [SerializeField] private AudioClip[] _sfxEsfera = new AudioClip[4];
+    [SerializeField] private UnityEngine.Audio.AudioMixerGroup _sfxMixerGroup;
+
     void Start()
     {
         CrearContenedor();
@@ -238,6 +242,10 @@ public class Generator : MonoBehaviour
         if (_esfera == null)
         {
             _esfera = Instantiate(_esferaPrefab, startCell.transform.position, Quaternion.identity);
+
+            SphereAudio audio = _esfera.GetComponent<SphereAudio>();
+            if (audio == null) audio = _esfera.gameObject.AddComponent<SphereAudio>();
+            audio.Configurar(_sfxEsfera, _sfxMixerGroup);
         }
         else
         {
