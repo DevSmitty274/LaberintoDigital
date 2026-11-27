@@ -154,7 +154,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 589.91644, y: 70.80261}
+  m_AnchoredPosition: {x: 589.9165, y: 70.802734}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &143734509
@@ -497,6 +497,8 @@ MonoBehaviour:
   _musica1: {fileID: 8300000, guid: 0827eb973d0137e45a53006f5cb3b47f, type: 3}
   _musica2: {fileID: 8300000, guid: 7a97bba094662aa40a597fb71e934ab5, type: 3}
   _track1: {fileID: 8300000, guid: 3ebf9fc6a2e03ba4e8471e3ccc129e01, type: 3}
+  _playOnStart: 1
+  _loop: 1
   _source: {fileID: 312405118}
 --- !u!1 &181166598
 GameObject:
@@ -5658,14 +5660,14 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: -2519075450312818752, guid: 8eff3536717197d4eb8a5f2ddf4807cf, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 3ebf9fc6a2e03ba4e8471e3ccc129e01, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
-  m_Pitch: 1.125
-  Loop: 1
+  m_Pitch: 1
+  Loop: 0
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 0
+  Priority: 41
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
@@ -5703,7 +5705,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -5915,7 +5917,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -598.0001, y: -23.588501}
+  m_AnchoredPosition: {x: -598, y: -23.588379}
   m_SizeDelta: {x: -1415.468, y: -165.5057}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &329073949
@@ -7344,7 +7346,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: -9029041520676462179, guid: 8eff3536717197d4eb8a5f2ddf4807cf, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -7389,7 +7391,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -7954,7 +7956,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 294.23187, y: -104.880035}
+  m_AnchoredPosition: {x: 294.23193, y: -104.88013}
   m_SizeDelta: {x: 557.978, y: 186.521}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1026238774

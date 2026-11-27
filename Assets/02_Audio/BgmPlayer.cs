@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.Audio;
-using System.Collections;
 
 public class BgmPlayer : MonoBehaviour
 {
@@ -18,6 +17,10 @@ public class BgmPlayer : MonoBehaviour
     [SerializeField] private AudioClip _musica2;
     [SerializeField] private AudioClip _track1;
 
+    [Header("Reproducción automática")]
+    [SerializeField] private bool _playOnStart = true;
+    [SerializeField] private bool _loop = true;
+
     [Header("Fuente")]
     [SerializeField] private AudioSource _source;
 
@@ -26,66 +29,56 @@ public class BgmPlayer : MonoBehaviour
         if (_source == null) _source = gameObject.AddComponent<AudioSource>();
 
         _source.playOnAwake = false;
-        _source.loop = false; // PlayOneShot no usa loop de todas formas
-        _source.outputAudioMixerGroup = _musicMixerGroup;
-        _source.volume = 1f; // el volumen real lo maneja el Mixer
+        _source.loop = _loop;
+        _source.spatialBlend = 0f; 
+        _source.volume = 1f;    
+
+        if (_musicMixerGroup != null)
+            _source.outputAudioMixerGroup = _musicMixerGroup;
     }
 
-    // ---------------- Reproducir una sola música con PlayOneShot ----------------
-
-    public void PlayMusica1(float volume = 1f)
+    private void Start()
     {
-        PlayOneShotUnico(_musica1, volume);
+        if (_playOnStart) PlayMusica1();
     }
 
-    public void PlayMusica2(float volume = 1f)
+    public void PlayMusica1(float volume = 1f) => PlayUnico(_musica1, volume);
+    public void PlayMusica2(float volume = 1f) => PlayUnico(_musica2, volume);
+    public void PlayTrack1(float volume = 1f) => PlayUnico(_track1, volume);
+
+    public void StopMusic()
     {
-        PlayOneShotUnico(_musica2, volume);
+        _source.Stop();
     }
-
-    public void PlayTrack1(float volume = 1f)
+    private void PlayUnico(AudioClip clip, float volume)
     {
-        PlayOneShotUnico(_track1, volume);
+        if (clip == null)
+        {
+            Debug.LogWarning("El clip es null", this);
+            return;
+        }
+
+        _source.Stop();
+        _source.clip = clip;
+        _source.loop = _loop;
+        _source.volume = volume;
+        _source.Play();
+
+        Debug.Log($"BgmPlayer: reproduciendo '{clip.name}' (isPlaying: {_source.isPlaying}, mute: {_source.mute})", this);
     }
-
-    /// <summary>
-    /// Detiene cualquier música anterior y reproduce solo el clip indicado con PlayOneShot.
-    /// </summary>
-    private void PlayOneShotUnico(AudioClip clip, float volume)
-    {
-        if (clip == null) return;
-
-        _source.Stop(); // aseguramos que no se solape con una reproducción anterior
-        _source.PlayOneShot(clip, volume);
-    }
-
-    // ---------------- Volumen real vía Mixer (Master / Music / SFX) ----------------
-
-    public void SetMasterVolume(float linear01)
-    {
-        SetMixerVolume(_masterVolumeParam, linear01);
-    }
-
-    public void SetMusicVolume(float linear01)
-    {
-        SetMixerVolume(_musicVolumeParam, linear01);
-    }
-
-    public void SetSfxVolume(float linear01)
-    {
-        SetMixerVolume(_sfxVolumeParam, linear01);
-    }
+    public void SetMasterVolume(float linear01) => SetMixerVolume(_masterVolumeParam, linear01);
+    public void SetMusicVolume(float linear01) => SetMixerVolume(_musicVolumeParam, linear01);
+    public void SetSfxVolume(float linear01) => SetMixerVolume(_sfxVolumeParam, linear01);
 
     private void SetMixerVolume(string param, float linear01)
     {
         if (_audioMixer == null || string.IsNullOrEmpty(param)) return;
 
         float dB = linear01 <= 0.0001f ? -80f : Mathf.Log10(linear01) * 20f;
-        _audioMixer.SetFloat(param, dB);
+
+        if (!_audioMixer.SetFloat(param, dB))
+            Debug.LogWarning($"BgmPlayer: el parámetro '{param}' no está expuesto en el Mixer.", this);
     }
-
-    // ---------------- (Opcional) Leer el volumen actual, útil para inicializar sliders ----------------
-
     public float GetMasterVolume() => GetMixerVolume(_masterVolumeParam);
     public float GetMusicVolume() => GetMixerVolume(_musicVolumeParam);
     public float GetSfxVolume() => GetMixerVolume(_sfxVolumeParam);
@@ -95,9 +88,7 @@ public class BgmPlayer : MonoBehaviour
         if (_audioMixer == null || string.IsNullOrEmpty(param)) return 1f;
 
         if (_audioMixer.GetFloat(param, out float dB))
-        {
             return dB <= -80f ? 0f : Mathf.Pow(10f, dB / 20f);
-        }
 
         return 1f;
     }
