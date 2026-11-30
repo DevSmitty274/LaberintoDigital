@@ -24,6 +24,15 @@ public class Timer : MonoBehaviour
 
     [SerializeField] private Rigidbody rb;
 
+    // Lo lee EndZone para calcular el bonus de tiempo al ganar
+    public float TiempoRestante => Mathf.Max(0f, tiempoRestante);
+
+    // Detiene el reloj sin disparar la derrota (se usa al ganar)
+    public void Detener()
+    {
+        activo = false;
+    }
+
     void OnEnable()
     {
         if (generator != null) generator.OnMazeGenerated += ReiniciarTemporizador;

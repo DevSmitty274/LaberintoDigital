@@ -11,6 +11,10 @@ public class Score : MonoBehaviour
     [SerializeField] private TMP_Text plantillaGanado; // texto "+N" (déjalo DESACTIVADO, hermano del puntaje)
     [SerializeField] private string prefijo = "Puntaje: ";
 
+    [Header("Bonus de tiempo")]
+    [Tooltip("Puntos por cada segundo que le quede al Timer al llegar a la meta.")]
+    [SerializeField] private int puntosPorSegundoRestante = 1;
+
     [Header("Animación del +N")]
     [SerializeField] private Vector2 desdeAfuera = new Vector2(-600f, 0f);
     [SerializeField] private float duracionEntrada = 0.35f;
@@ -27,6 +31,10 @@ public class Score : MonoBehaviour
     private Tween tweenGolpe;
 
     public int Puntaje => puntaje;
+
+    // Desglose para mostrar en el resultado final si se quiere
+    public int PuntosColeccionables { get; private set; }
+    public int BonusTiempo { get; private set; }
 
     void OnEnable()
     {
@@ -51,11 +59,27 @@ public class Score : MonoBehaviour
     void Sumar(int puntos)
     {
         puntaje += puntos;
+        PuntosColeccionables += puntos;
 
         AnimarGanado(puntos);
 
         // Cada coleccionable vuelve a dibujar el camino desde la pelota hasta el cubo
         if (generator != null) generator.DibujarSolucion();
+    }
+
+    // ---------- Bonus de tiempo: lo llama EndZone al ganar ----------
+
+    public int SumarBonusTiempo(float segundosRestantes)
+    {
+        int bonus = Mathf.Max(0, Mathf.FloorToInt(segundosRestantes)) * puntosPorSegundoRestante;
+        BonusTiempo = bonus;
+        puntaje += bonus;
+
+        puntajeMostrado = puntaje;
+        ActualizarTexto();
+
+        Debug.Log($"Score: coleccionables {PuntosColeccionables} + bonus tiempo {bonus} ({segundosRestantes:F1}s) = {puntaje}");
+        return bonus;
     }
 
     // ---------- +N: entra desde afuera y vuela hacia el puntaje ----------
@@ -127,6 +151,8 @@ public class Score : MonoBehaviour
         DetenerTweens();
         puntaje = 0;
         puntajeMostrado = 0;
+        PuntosColeccionables = 0;
+        BonusTiempo = 0;
 
         if (textoPuntaje != null) textoPuntaje.transform.localScale = Vector3.one;
         ActualizarTexto();

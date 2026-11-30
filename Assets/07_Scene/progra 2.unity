@@ -6301,6 +6301,7 @@ MonoBehaviour:
   _score: {fileID: 1511822691}
   _resultado: {fileID: 1511822693}
   _camaraFOV: {fileID: 444209215}
+  _timer: {fileID: 0}
   mpu: {fileID: 1459020318}
 --- !u!114 &444209215
 MonoBehaviour:
@@ -10114,6 +10115,7 @@ MonoBehaviour:
   textoPuntaje: {fileID: 1268323265}
   plantillaGanado: {fileID: 1099036626}
   prefijo: 'Puntaje: '
+  puntosPorSegundoRestante: 1
   desdeAfuera: {x: -600, y: 0}
   duracionEntrada: 0.35
   pausa: 0.25

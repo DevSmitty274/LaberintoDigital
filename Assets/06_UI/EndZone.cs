@@ -22,6 +22,7 @@ public class EndZone : MonoBehaviour
     [SerializeField] private Score _score;
     [SerializeField] private ResultadoFinal _resultado;
     [SerializeField] private CameraFOVIntro _camaraFOV;
+    [SerializeField] private Timer _timer;
     public MPU6050QuaternionReceiver mpu;
 
     private bool _finalMostrado = false;
@@ -35,6 +36,8 @@ public class EndZone : MonoBehaviour
             _resultado = FindAnyObjectByType<ResultadoFinal>(FindObjectsInactive.Include);
         if (_camaraFOV == null)
             _camaraFOV = FindAnyObjectByType<CameraFOVIntro>(FindObjectsInactive.Include);
+        if (_timer == null)
+            _timer = FindAnyObjectByType<Timer>(FindObjectsInactive.Include);
 
         Debug.Log($"EndZone Awake -> fader:{_fader != null} score:{_score != null} resultado:{_resultado != null} camara:{_camaraFOV != null} uiJuego:{uiTiempoPuntos != null}", this);
 
@@ -62,6 +65,13 @@ public class EndZone : MonoBehaviour
         _finalMostrado = true;
 
         Debug.Log("EndZone: MostrarFinal, gano = " + gano);
+
+        // Al ganar: se para el reloj y el tiempo que sobra se suma al puntaje
+        if (gano && _timer != null)
+        {
+            _timer.Detener();
+            if (_score != null) _score.SumarBonusTiempo(_timer.TiempoRestante);
+        }
 
         MostrarUIJuego(false); // se oculta apenas termina el nivel
         CerrarMPU();
