@@ -7920,6 +7920,12 @@ MonoBehaviour:
   _coleccionablePrefab: {fileID: 2009781463}
   _cantidadColeccionables: 23
   _alturaColeccionable: 0.3
+  _sfxEsfera:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _sfxMixerGroup: {fileID: 0}
 --- !u!4 &877959953
 Transform:
   m_ObjectHideFlags: 0
@@ -9199,6 +9205,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1893173212}
+        m_TargetAssemblyTypeName: AudioBotones, Assembly-CSharp
+        m_MethodName: Sonar
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1362132179
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9709,6 +9727,18 @@ MonoBehaviour:
       - m_Target: {fileID: 444209214}
         m_TargetAssemblyTypeName: EndZone, Assembly-CSharp
         m_MethodName: ReiniciarNivel
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1893173212}
+        m_TargetAssemblyTypeName: AudioBotones, Assembly-CSharp
+        m_MethodName: Sonar
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -15701,6 +15731,10 @@ GameObject:
   m_Component:
   - component: {fileID: 1893173210}
   - component: {fileID: 1893173209}
+  - component: {fileID: 1893173211}
+  - component: {fileID: 1893173212}
+  - component: {fileID: 1893173213}
+  - component: {fileID: 1893173214}
   m_Layer: 0
   m_Name: GameObject
   m_TagString: Untagged
@@ -15738,6 +15772,73 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1893173211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1893173208}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c43f3d132c3c73246b278f86a1b70bb2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioColeccionable
+  _sonidoRecoger: {fileID: 8300000, guid: 623deb3144695f148a62097f80717f83, type: 3}
+  _sfxMixerGroup: {fileID: 24300002, guid: 8eff3536717197d4eb8a5f2ddf4807cf, type: 2}
+  _volumen: 0.8
+  _rangoPitch: {x: 0.95, y: 1.1}
+--- !u!114 &1893173212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1893173208}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ff78ade6b324d34b8df54681b3488a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioBotones
+  _sonidoClick: {fileID: 8300000, guid: afcc26c08a857c140887d3bd7f30406c, type: 3}
+  _sfxMixerGroup: {fileID: 24300002, guid: 8eff3536717197d4eb8a5f2ddf4807cf, type: 2}
+  _volumen: 0.8
+--- !u!114 &1893173213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1893173208}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b61a6b67146874548918eee310a2f320, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioTiempo
+  _textoTiempo: {fileID: 1712280648}
+  _objetoVictoria: {fileID: 1657242416}
+  _musicaDerrota: {fileID: 8300000, guid: af537acd8605ce2438d7389e5e9b97bc, type: 3}
+  _mixerGroup: {fileID: 24300002, guid: 8eff3536717197d4eb8a5f2ddf4807cf, type: 2}
+  _volumen: 1
+  _bgmPlayer: {fileID: 161102739}
+--- !u!114 &1893173214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1893173208}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e0bb3d40a11d064db4a474d441f103a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioTension
+  _textoTiempo: {fileID: 1712280648}
+  _objetoVictoria: {fileID: 1657242416}
+  _sonidoTension: {fileID: 8300000, guid: c5e5653718ec1e4428f04f3485c05a0b, type: 3}
+  _mixerGroup: {fileID: 24300002, guid: 8eff3536717197d4eb8a5f2ddf4807cf, type: 2}
+  _volumen: 0.8
+  _segundosDeAviso: 60
 --- !u!1 &1936469658
 GameObject:
   m_ObjectHideFlags: 0
