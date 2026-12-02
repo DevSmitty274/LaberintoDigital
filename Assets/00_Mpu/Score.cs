@@ -9,7 +9,7 @@ public class Score : MonoBehaviour
     [Header("Textos")]
     [SerializeField] private TMP_Text textoPuntaje;    // puntaje acumulado (con degradado)
     [SerializeField] private TMP_Text plantillaGanado; // texto "+N" (déjalo DESACTIVADO, hermano del puntaje)
-    [SerializeField] private string prefijo = "Puntaje: ";
+    [SerializeField] private string prefijo = "";
 
     [Header("Bonus de tiempo")]
     [Tooltip("Puntos por cada segundo que le quede al Timer al llegar a la meta.")]

@@ -8357,7 +8357,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1027087975
 RectTransform:
   m_ObjectHideFlags: 0
@@ -10415,7 +10415,7 @@ MonoBehaviour:
   generator: {fileID: 877959952}
   textoPuntaje: {fileID: 1268323265}
   plantillaGanado: {fileID: 1099036626}
-  prefijo: 'Puntaje: '
+  prefijo: 
   puntosPorSegundoRestante: 1
   desdeAfuera: {x: -600, y: 0}
   duracionEntrada: 0.35
